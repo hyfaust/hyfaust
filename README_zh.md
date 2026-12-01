@@ -11,8 +11,7 @@ Just coding for fun.
 ### 🔬 研究与兴趣
 
 - 🧪 研究方向：`math and physics（perhaps）`、`material science`、`机器学习（生活所迫）`
-- 📖 当前关注：`哈基米`、`如何傍上一个好富婆`、`不是我害了你，而是这乱世害了你啊`
-- 🧰 喜爱的软件/项目：`Git`、`Obsidian`、`Zotero`、`ImageMagick`、`Typora（可惜它不是自由软件）`
+- 🧰 喜爱的软件/项目：`Git`、`Zotero`、`ImageMagick`
 - 💡 一些推荐：`GNU`、`Better Call Saul`、`Girls Band Cry`、`《金阁寺》`、`《庄子》`
 
 ### 🛠️ 技术栈与工具

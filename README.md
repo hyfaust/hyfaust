@@ -11,8 +11,7 @@ Just coding for fun.
 ### 🔬 Research & Interests
 
 - 🧪 Research direction: `math and physics (perhaps)`, `material science`, `Machine Learning (out of necessity)`
-- 📖 Current focus: `hachimi`, `finding a wealthy benefactress`, `It wasn't me who ruined you — it was this chaotic world`
-- 🧰 My favorite software / projects: `Git`, `Obsidian`, `Zotero`, `ImageMagick`, `Typora (pity it's not free software)`
+- 🧰 My favorite software / projects: `Git`, `Zotero`, `ImageMagick`
 - 💡 Some recommendations: GNU, Better Call Saul, Girls Band Cry, *The Temple of the Golden Pavilion*, *Zhuangzi*
 
 ### 🛠️ Tech Stack & Tools
